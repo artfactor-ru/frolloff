@@ -38,7 +38,7 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: mix.fluid(24px, 30px);
-    align-items: center;
+    align-items: start;
     padding: 0;
     margin: 0;
     list-style: none;
@@ -54,18 +54,13 @@
         margin: 0 auto;
     }
 
-    // Высота цифры каждого шага своя (по макету): 01 — 1.5, 02 — 1.53, 03 — 1.96
-    // от базового размера --how-to-number-size. У «03» бокс в раскладке
-    // короче картинки (--number-box = высота «02») — хвост цифры свисает
-    // на текст; заголовок центрируется ниже середины цифры (--title-y).
+    // Пропорции цифр разные, но область и линия заголовков общие для всех шагов.
     .how-to-step:nth-child(2) {
         --number-ratio: 1.53;
     }
 
     .how-to-step:nth-child(3) {
         --number-ratio: 1.96;
-        --number-box: 1.53;
-        --title-y: 0.48;
     }
 }
 

@@ -10,12 +10,11 @@
 
 .how-to-step {
     // Базовый размер цифр: высота цифры = --number-ratio × этот размер.
-    // --number-ratio, --number-box (высота бокса цифры в раскладке; у «03»
-    // он короче картинки — хвост свисает на текст, как в макете)
-    // и --title-y (центр заголовка на цифре, доля её высоты)
-    // переопределяются на уровне блока (.how-to-steps) по позиции шага.
+    // Высота области --number-box и позиция заголовка --title-y общие для всех шагов.
+    // Пропорции изображений --number-ratio задаются по позиции шага.
     --how-to-number-size: #{mix.fluid(73px, 100px)};
     --number-ratio: 1.5;
+    --number-box: 1.53;
     --title-y: 0.47;
 
     position: relative;
@@ -56,7 +55,7 @@
         @include mix.text-gold;
 
         position: absolute;
-        top: calc(var(--number-ratio) * var(--how-to-number-size) * var(--title-y));
+        top: calc(var(--number-box) * var(--how-to-number-size) * var(--title-y));
         left: 50%;
         transform: translate(-50%, -50%);
         font-family: var(--font-family-primary);
