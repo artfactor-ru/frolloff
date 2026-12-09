@@ -21,7 +21,7 @@
 
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 59px;
     align-items: center;
     min-width: 0;
 
@@ -31,10 +31,12 @@
 
     @include bp.mq(tablet-l) {
         --how-to-number-size: 49.4px;
+        gap: 40px;
     }
 
     @include bp.mq(tablet) {
         --how-to-number-size: 36.5px;
+        gap: 20px;
     }
 
     .number {
