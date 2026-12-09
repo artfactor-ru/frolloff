@@ -199,6 +199,8 @@ $visual-layouts: (
 
     .section-text {
         @include mix.text-lg;
+        position: relative;
+        z-index: 2;
 
         max-width: mix.fluid(574px, 684px);
 
